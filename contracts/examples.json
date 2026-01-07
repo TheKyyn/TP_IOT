@@ -1,0 +1,84 @@
+{
+  "classroom": {
+    "telemetry": {
+      "topic": "classroom/esp32-01/telemetry",
+      "description": "Données météo périodiques",
+      "payload": {
+        "deviceId": "esp32-01",
+        "ts": 1767780150,
+        "seq": 6447,
+        "tempC": 22.5,
+        "humPct": 65.3,
+        "batteryPct": 85,
+        "tempUnit": "C",
+        "tempValue": 22.5
+      }
+    },
+    "events": {
+      "topic": "classroom/esp32-01/events",
+      "description": "Événement ponctuel",
+      "payload": {
+        "type": "alert",
+        "code": "LOW_BATTERY",
+        "message": "Niveau de batterie faible",
+        "value": 15,
+        "timestamp": 1704614400000
+      }
+    },
+    "cmd": {
+      "topic": "classroom/esp32-01/cmd",
+      "description": "Commande envoyée au device",
+      "payload": {
+        "action": "set_interval",
+        "value": 30000,
+        "requestId": "req-12345"
+      }
+    },
+    "status": {
+      "topic": "classroom/esp32-01/status",
+      "description": "Statut de connexion",
+      "payload": {
+        "status": "online",
+        "ip": "192.168.1.100",
+        "firmware": "1.0.0",
+        "uptime": 3600000,
+        "timestamp": 1704614400000
+      }
+    }
+  },
+  "flipper": {
+    "button": {
+      "topic": "flipper/flip01/button",
+      "description": "Appui sur un bouton",
+      "payload": {
+        "value": 1,
+        "timestamp": 1767780150000
+      }
+    },
+    "left": {
+      "topic": "flipper/flip01/left",
+      "description": "Action flipper gauche",
+      "payload": {
+        "value": 1,
+        "timestamp": 1767780150000
+      }
+    },
+    "right": {
+      "topic": "flipper/flip01/right",
+      "description": "Action flipper droit",
+      "payload": {
+        "value": 1,
+        "timestamp": 1767780150000
+      }
+    },
+    "score": {
+      "topic": "flipper/flip01/score",
+      "description": "Événement de score",
+      "payload": {
+        "value": 1000,
+        "total": 15000,
+        "timestamp": 1767780150000
+      }
+    }
+  }
+}
